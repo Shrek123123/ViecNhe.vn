@@ -235,9 +235,10 @@ if ($cv_file_path) {
             display: flex;
         }
 
-        .change-info-option {
+        .sidebar .change-info-option {
             width: 100%;
             padding: 10px 12px;
+            margin-bottom: 0;
             border: 1px solid #f0d8d8;
             background: linear-gradient(180deg, #ffffff 0%, #fff8f8 100%);
             color: #733333;
@@ -249,7 +250,7 @@ if ($cv_file_path) {
             transition: all 0.2s ease;
         }
 
-        .change-info-option:hover {
+        .sidebar .change-info-option:hover {
             background: #b23b3b;
             color: #fff;
             border-color: #b23b3b;
